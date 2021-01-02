@@ -61,4 +61,4 @@ get_paths:
 | `-v ${PWD}/somedir/:/somedir/` | copy this directory to the same directory inside the docker container/image; make sure to do this for both your blender directories, your config, your script, and any other dependencies you need to run |
 | `tennisgazelle/blender-pipeline:latest` | the docker image specific for this |
 | `blender/cool_scene.blend` | the blender file to render (the path is technically within the dockerfile, so wherever you place it from where you specify it _(see a few bullet points ago)_) |
-| `-- python scripts/get_path.py` | the file (technically, a relative path from within the docker container) |
+| `-- python scripts/get_path.py` | the file (again, technically a relative path from within the docker container) |
