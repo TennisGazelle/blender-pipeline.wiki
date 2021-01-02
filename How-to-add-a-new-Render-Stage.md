@@ -32,7 +32,7 @@ This step is technically optional, but should go hand in hand per stage (or clum
 
 For this example, we'll be using the `cool_scene` stage found in the template.
 
-### I want to add a step to render a blender file
+### I want to add a step to render a blender file _on a specific **stage**_.
 
 ```makefile
 cool_scene_render: blender/cool_scene.blend
