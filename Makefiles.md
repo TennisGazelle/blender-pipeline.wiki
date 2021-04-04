@@ -1,10 +1,8 @@
-## Makefile Updates
-
-This step is technically optional, but should go hand in hand per stage (or clumps of stages) to help determine what to do.
-
-For this example, we'll be using the `cool_scene` stage found in the template.
+## Makefiles
 
 ### *Use Case 1:* I want to add a step to render a blender file _on a specific **stage**_.
+
+> For this example, we'll be using the `cool_scene` stage found in the template.
 
 ```makefile
 cool_scene_render: blender/cool_scene.blend
@@ -18,6 +16,8 @@ cool_scene_render: blender/cool_scene.blend
   3. save and run `make cool_scene_render`
 
 ### *Use Case 2:* I want to run a python file _**within**_ a blender file
+
+> For this example, we'll be using the `scripts/get_path.py` python file found in the template.
 
 ```makefile
 get_paths:
