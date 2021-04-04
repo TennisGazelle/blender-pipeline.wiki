@@ -1,4 +1,4 @@
-# How to create a stage
+# How to create a Render stage
 
 Create a new entry in `config.yaml` that consists of a few things:
 
